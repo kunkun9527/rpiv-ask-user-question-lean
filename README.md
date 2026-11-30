@@ -12,7 +12,7 @@
 <p align="center"><img src="assets/chart.svg" alt="Always-on context: 1,258 tokens upstream, 220 Lean, 82.5% less" width="800"></p>
 <!-- token-benchmark:summary:end -->
 
-A lean version of [`@juicesharp/rpiv-ask-user-question`](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question). It runs the upstream `2.15.0` runtime as-is; I only condensed the tool description the model reads on every turn.
+A lean version of [`@juicesharp/rpiv-ask-user-question`](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question). It runs the upstream `2.16.0` runtime as-is; I only condensed the tool description the model reads on every turn.
 
 ## Install
 

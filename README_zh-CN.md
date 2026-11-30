@@ -12,7 +12,7 @@
 <p align="center"><img src="assets/chart.zh-CN.svg" alt="常驻上下文：上游 1,258 tokens，精简版 220，少 82.5%" width="800"></p>
 <!-- token-benchmark:summary:end -->
 
-[`@juicesharp/rpiv-ask-user-question`](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question) 的精简版。运行时直接用上游 `2.15.0`，我只精简了模型每轮都要读的工具说明。
+[`@juicesharp/rpiv-ask-user-question`](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question) 的精简版。运行时直接用上游 `2.16.0`，我只精简了模型每轮都要读的工具说明。
 
 ## 安装
 
