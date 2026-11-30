@@ -47,8 +47,8 @@ pi install npm:@ssk_dev/rpiv-ask-user-question-lean
 
 | 版本 | 构成 | 合计 |
 | --- | --- | ---: |
-| Lean `@ssk_dev/rpiv-ask-user-question-lean@2.15.0` | `ask_user_question` (220) | **220** |
-| 上游 `@juicesharp/rpiv-ask-user-question@2.15.0` | `ask_user_question` (1,258) | **1,258** |
+| Lean `@ssk_dev/rpiv-ask-user-question-lean@2.16.0` | `ask_user_question` (220) | **220** |
+| 上游 `@juicesharp/rpiv-ask-user-question@2.16.0` | `ask_user_question` (1,258) | **1,258** |
 
 <sub>测量方式：Pi 1.4.0，每个版本在独立的临时进程里测，工作目录和配置都是空的。不计内置工具、Skills、上下文文件、会话历史、用户消息、其他扩展、运行时 UI 和 Slash Commands；计入 `before_agent_start` 注入的内容。Token 按 `ceil(字符数 / 4)` 估算，不是实际计费值。</sub>
 <!-- token-benchmark:benchmark:end -->

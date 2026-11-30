@@ -47,8 +47,8 @@ With only this extension enabled, what the model reads on every turn:
 
 | Variant | Breakdown | Total |
 | --- | --- | ---: |
-| Lean `@ssk_dev/rpiv-ask-user-question-lean@2.15.0` | `ask_user_question` (220) | **220** |
-| Upstream `@juicesharp/rpiv-ask-user-question@2.15.0` | `ask_user_question` (1,258) | **1,258** |
+| Lean `@ssk_dev/rpiv-ask-user-question-lean@2.16.0` | `ask_user_question` (220) | **220** |
+| Upstream `@juicesharp/rpiv-ask-user-question@2.16.0` | `ask_user_question` (1,258) | **1,258** |
 
 <sub>Method: Pi 1.4.0, each variant measured in its own temporary process with an empty working directory and configuration. Built-in tools, skills, context files, session history, user messages, other extensions, runtime UI and slash commands are not counted; `before_agent_start` additions are. Tokens are estimated as `ceil(characters / 4)`, not billed tokens.</sub>
 <!-- token-benchmark:benchmark:end -->
